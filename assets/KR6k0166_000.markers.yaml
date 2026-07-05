@@ -121,7 +121,6 @@ markers:
   - {type: variant, offset: 133, length: 1, content: 已, 卍續: 巳}
   - {type: xml-element, offset: 139, content: '', id: itemX42p0604a1901_end, name: item, role: close, attrs: {'xml:id': itemX42p0604a1901}}
   - {type: xml-element, offset: 139, content: '', id: itemX42p0604a1908, name: item, role: open, attrs: {'xml:id': itemX42p0604a1908}}
-  - {type: substitution, offset: 141, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: variant, offset: 142, length: 1, content: 已, 卍續: 巳}
   - {type: xml-element, offset: 146, content: '', id: itemX42p0604a1908_end, name: item, role: close, attrs: {'xml:id': itemX42p0604a1908}}
   - {type: line-break, offset: 146, content: '', id: KR6k0166_X_000-0604a20, ed: X, 'n': 0604a20}
@@ -471,7 +470,6 @@ markers:
   - {type: xml-element, offset: 695, content: '', id: KR6k0166_X_000-bkkxmlele86, name: list, role: open, attrs: {rend: no-marker}}
   - {type: xml-element, offset: 695, content: '', id: itemX42p0604c2101, name: item, role: open, attrs: {'xml:id': itemX42p0604c2101}}
   - {type: indent, offset: 704, content: 　, id: KR6k0166_X_000-bkkind34}
-  - {type: substitution, offset: 705, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: xml-element, offset: 713, content: '', id: itemX42p0604c2101_end, name: item, role: close, attrs: {'xml:id': itemX42p0604c2101}}
   - {type: line-break, offset: 713, content: '', id: KR6k0166_X_000-0604c22, ed: X, 'n': 0604c22}
   - {type: line-break, offset: 713, content: '', id: KR6k0166_X_000-0218b13, ed: R067, 'n': 0218b13}
@@ -479,7 +477,6 @@ markers:
   - {type: variant, offset: 718, length: 1, content: 但, 卍續: 伹}
   - {type: indent, offset: 721, content: 　, id: KR6k0166_X_000-bkkind35}
   - {type: variant, offset: 721, length: 1, content: 但, 卍續: 伹}
-  - {type: substitution, offset: 721, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3160}}
   - {type: xml-element, offset: 722, content: '', id: itemX42p0604c2201_end, name: item, role: close, attrs: {'xml:id': itemX42p0604c2201}}
   - {type: xml-element, offset: 722, content: '', id: KR6k0166_X_000-bkkxmlele87, name: list, role: close, attrs: {rend: no-marker}}
   - {type: xml-element, offset: 722, content: '', id: itemX42p0604c2001_end, name: item, role: close, attrs: {'xml:id': itemX42p0604c2001}}
@@ -3024,4 +3021,4 @@ markers:
   - {type: variant, offset: 30254, length: 1, content: 但, 卍續: 伹}
   body: []
   back: []
-hash: sha256:f4c9b01e70fcc4a45fbc96cd5b64a99974401bcb998f1c0e1fc9468f964e650b
+hash: sha256:84e903d86a6f0c9e495b604283f3ece3c20dba8f9fe501a546b65ec92c546d25
