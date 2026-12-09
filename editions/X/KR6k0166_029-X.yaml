@@ -8,11 +8,11 @@ body:
   hash: sha256:1a602a9373f9f1f08514c96d5a5356604814c6bf5c8e14fc94e6250162f89320
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第十四末, id: KR6k0166_X_14b-juan-start, juan_n: 14b, jhead: 四分律鈔批卷第十四末}
-  - {type: 其他, offset: 0, content: 沙彌別行篇第二十八, id: KR6k0166_X_14b-mulu-1, level: '4'}
-  - {type: 其他, offset: 15959, content: 尼眾別行篇第二十九, id: KR6k0166_X_14b-mulu-2, level: '4'}
-  - {type: 其他, offset: 21419, content: 諸部別行篇第三十, id: KR6k0166_X_14b-mulu-3, level: '4'}
+  - {type: 'cbeta:mulu', offset: 0, content: 沙彌別行篇第二十八, id: KR6k0166_X_14b-mulu-1, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15959, content: 尼眾別行篇第二十九, id: KR6k0166_X_14b-mulu-2, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 21419, content: 諸部別行篇第三十, id: KR6k0166_X_14b-mulu-3, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 25250, content: 四分律鈔批卷第十四末終, id: KR6k0166_X_14b-juan-end, juan_n: 14b, jhead: 四分律鈔批卷第十四末終}
-  - {type: 序, offset: 25250, content: No. 736-A, id: KR6k0166_X_14b-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 25250, content: No. 736-A, id: KR6k0166_X_14b-mulu-4, level: '1', mulu_type: 序}
 metadata:
   title: 四分律行事鈔批
   edition:
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:40931538e4519aa2bfc609ec06d4361d83b7fddbff89a78d38c00b72ad6b5069
+hash: sha256:941606665167c99ac891c369479ab7508387b99686a6b45f48728ea8b9214a59

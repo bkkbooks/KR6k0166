@@ -8,10 +8,10 @@ body:
   hash: sha256:2e88e4ea31b27737b969baa3615edc422ae5f3a6792bb2114c06913001825ee0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第十三末, id: KR6k0166_X_13b-juan-start, juan_n: 13b, jhead: 四分律鈔批卷第十三末}
-  - {type: 其他, offset: 0, content: 對施興治法篇第二十, id: KR6k0166_X_13b-mulu-1, level: '4'}
-  - {type: 其他, offset: 5767, content: 頭陀行儀篇第二十一, id: KR6k0166_X_13b-mulu-2, level: '4'}
-  - {type: 其他, offset: 10507, content: 僧像致敬篇第二十二, id: KR6k0166_X_13b-mulu-3, level: '4'}
-  - {type: 其他, offset: 20404, content: 訃請設則篇第二十三, id: KR6k0166_X_13b-mulu-4, level: '4'}
+  - {type: 'cbeta:mulu', offset: 0, content: 對施興治法篇第二十, id: KR6k0166_X_13b-mulu-1, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5767, content: 頭陀行儀篇第二十一, id: KR6k0166_X_13b-mulu-2, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10507, content: 僧像致敬篇第二十二, id: KR6k0166_X_13b-mulu-3, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 20404, content: 訃請設則篇第二十三, id: KR6k0166_X_13b-mulu-4, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 25568, content: 四分律鈔批卷第十三末, id: KR6k0166_X_13b-juan-end, juan_n: 13b, jhead: 四分律鈔批卷第十三末}
 metadata:
   title: 四分律行事鈔批
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:971cd25023aa959f02afbe844a584cc68bfe1b7ed4526b40f79caf9d60ff6d00
+hash: sha256:9bb6ee596849b9133162e7d8b558d32f054d5598f1f0e8ea27ab41dbce83e689

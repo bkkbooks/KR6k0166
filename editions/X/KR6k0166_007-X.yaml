@@ -8,9 +8,9 @@ body:
   hash: sha256:cf73d1c9dc51574aa207a8a525e8b60286031a81ece8644fd1d84957c3fa4d9d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第三末, id: KR6k0166_X_3b-juan-start, juan_n: 3b, jhead: 四分律鈔批卷第三末}
-  - {type: 其他, offset: 12, content: 集僧通局篇第二, id: KR6k0166_X_3b-mulu-1, level: '4'}
-  - {type: 其他, offset: 9754, content: 足數眾相篇第三, id: KR6k0166_X_3b-mulu-2, level: '4'}
-  - {type: 其他, offset: 18320, content: 受欲是非篇第四, id: KR6k0166_X_3b-mulu-3, level: '4'}
+  - {type: 'cbeta:mulu', offset: 12, content: 集僧通局篇第二, id: KR6k0166_X_3b-mulu-1, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9754, content: 足數眾相篇第三, id: KR6k0166_X_3b-mulu-2, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18320, content: 受欲是非篇第四, id: KR6k0166_X_3b-mulu-3, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 24653, content: 四分律鈔批卷第三末, id: KR6k0166_X_3b-juan-end, juan_n: 3b, jhead: 四分律鈔批卷第三末}
 metadata:
   title: 四分律行事鈔批
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:4cd4071ca64256ecb313d8e5061bdcc10e654e0d6f3e5edfca2d36d52a1ca08e
+hash: sha256:f7858c22058d09de00f50f3eac40f1009335d3c5d34400329c8d1648a9994bc7

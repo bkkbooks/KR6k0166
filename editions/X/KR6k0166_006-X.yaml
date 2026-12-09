@@ -8,8 +8,8 @@ body:
   hash: sha256:c76fe5fd77bf6222b16c710b5507d69580cc177510f5673552baeb164c89392c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第三本, id: KR6k0166_X_3a-juan-start, juan_n: 3a, jhead: 四分律鈔批卷第三本}
-  - {type: 其他, offset: 7259, content: 第四廣釋三十篇之義, id: KR6k0166_X_3a-mulu-1, level: '3'}
-  - {type: 其他, offset: 7259, content: 標宗顯德篇第一, id: KR6k0166_X_3a-mulu-2, level: '4'}
+  - {type: 'cbeta:mulu', offset: 7259, content: 第四廣釋三十篇之義, id: KR6k0166_X_3a-mulu-1, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7259, content: 標宗顯德篇第一, id: KR6k0166_X_3a-mulu-2, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 23592, content: 四分律鈔批卷第三本, id: KR6k0166_X_3a-juan-end, juan_n: 3a, jhead: 四分律鈔批卷第三本}
 metadata:
   title: 四分律行事鈔批
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:e0bbe26ef93ae775c8aec838cfa48e30b9080aa8adf218d13d7807bbeb3f05d2
+hash: sha256:bce84617d222faa2104c5836e8bfec68c4baff02e823b3787ecff91d17184bf3

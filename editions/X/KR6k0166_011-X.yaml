@@ -8,9 +8,9 @@ body:
   hash: sha256:7eaef765050a76eef20a5de7756e32ad3ff1f298eec5c092d7d297013cfc6616
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第五末, id: KR6k0166_X_5b-juan-start, juan_n: 5b, jhead: 四分律鈔批卷第五末}
-  - {type: 其他, offset: 12, content: 師資相攝篇第九, id: KR6k0166_X_5b-mulu-1, level: '4'}
-  - {type: 其他, offset: 9491, content: 說戒正儀篇第十, id: KR6k0166_X_5b-mulu-2, level: '4'}
-  - {type: 其他, offset: 18591, content: 安居䇿修篇第十一, id: KR6k0166_X_5b-mulu-3, level: '4'}
+  - {type: 'cbeta:mulu', offset: 12, content: 師資相攝篇第九, id: KR6k0166_X_5b-mulu-1, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9491, content: 說戒正儀篇第十, id: KR6k0166_X_5b-mulu-2, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18591, content: 安居䇿修篇第十一, id: KR6k0166_X_5b-mulu-3, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 24950, content: 四分律鈔批卷第五末, id: KR6k0166_X_5b-juan-end, juan_n: 5b, jhead: 四分律鈔批卷第五末}
 metadata:
   title: 四分律行事鈔批
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:8b143e519df849e0f27ef53746f4ea0614fc3907354c15e82ec16afde0ed3a18
+hash: sha256:f1b3ba97770662a227abe4b00cd28b5e9b3329c756e25690f012e48ab11d715a

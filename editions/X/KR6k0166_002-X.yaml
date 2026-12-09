@@ -8,15 +8,15 @@ body:
   hash: sha256:3e74d1d14746c27aad72a7549987fa536dd63b6c4e4dd7d58caa8f52960661ef
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔講前加行方便卷第一, id: KR6k0166_X_1a-juan-start, juan_n: 1a, jhead: 四分律鈔講前加行方便卷第一}
-  - {type: 序, offset: 12, content: 序, id: KR6k0166_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 574, content: 六門分別, id: KR6k0166_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 621, content: 一教起所因, id: KR6k0166_X_1a-mulu-3, level: '2'}
-  - {type: 其他, offset: 1445, content: 二結集所由, id: KR6k0166_X_1a-mulu-4, level: '2'}
-  - {type: 其他, offset: 3186, content: 三分部時節, id: KR6k0166_X_1a-mulu-5, level: '2'}
-  - {type: 其他, offset: 7103, content: 四律本翻譯時代不同, id: KR6k0166_X_1a-mulu-6, level: '2'}
-  - {type: 其他, offset: 7475, content: 五約藏教明分齊並釋立宗題目, id: KR6k0166_X_1a-mulu-7, level: '2'}
-  - {type: 其他, offset: 8263, content: 六隨文判釋, id: KR6k0166_X_1a-mulu-8, level: '2'}
-  - {type: 序, offset: 8433, content: 第一釋序, id: KR6k0166_X_1a-mulu-9, level: '3'}
+  - {type: 'cbeta:mulu', offset: 12, content: 序, id: KR6k0166_X_1a-mulu-1, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 574, content: 六門分別, id: KR6k0166_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 621, content: 一教起所因, id: KR6k0166_X_1a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1445, content: 二結集所由, id: KR6k0166_X_1a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3186, content: 三分部時節, id: KR6k0166_X_1a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7103, content: 四律本翻譯時代不同, id: KR6k0166_X_1a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7475, content: 五約藏教明分齊並釋立宗題目, id: KR6k0166_X_1a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8263, content: 六隨文判釋, id: KR6k0166_X_1a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8433, content: 第一釋序, id: KR6k0166_X_1a-mulu-9, level: '3', mulu_type: 序}
   - {type: 'cbeta:juan-end', offset: 13391, content: 四分律鈔批卷第一本, id: KR6k0166_X_1a-juan-end, juan_n: 1a, jhead: 四分律鈔批卷第一本}
 metadata:
   title: 四分律行事鈔批
@@ -26,4 +26,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:40027db5d6b6746345d3b6f56b3fcddc3f8f9aaaf351b22757486653d582ade0
+hash: sha256:d739a78fc573cc825c2030868c23c4961c45149aaa35af39f84af3407c0f6f0b

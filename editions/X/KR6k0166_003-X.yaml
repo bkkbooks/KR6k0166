@@ -8,10 +8,10 @@ body:
   hash: sha256:64fc915c36b3ca8af79d33a61711d627b9dba526736955f18433b8a6495cb1c7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第一末, id: KR6k0166_X_1b-juan-start, juan_n: 1b, jhead: 四分律鈔批卷第一末}
-  - {type: 其他, offset: 0, content: 第二略列三十篇名, id: KR6k0166_X_1b-mulu-1, level: '3'}
-  - {type: 其他, offset: 63, content: 第三正釋十門義, id: KR6k0166_X_1b-mulu-2, level: '3'}
-  - {type: 其他, offset: 12628, content: 第四廣釋三十篇之義, id: KR6k0166_X_1b-mulu-3, level: '3'}
-  - {type: 其他, offset: 12628, content: 標宗顯德篇第一, id: KR6k0166_X_1b-mulu-4, level: '4'}
+  - {type: 'cbeta:mulu', offset: 0, content: 第二略列三十篇名, id: KR6k0166_X_1b-mulu-1, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 63, content: 第三正釋十門義, id: KR6k0166_X_1b-mulu-2, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12628, content: 第四廣釋三十篇之義, id: KR6k0166_X_1b-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12628, content: 標宗顯德篇第一, id: KR6k0166_X_1b-mulu-4, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 15784, content: 四分律鈔批卷第一末, id: KR6k0166_X_1b-juan-end, juan_n: 1b, jhead: 四分律鈔批卷第一末}
 metadata:
   title: 四分律行事鈔批
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:2bd7325df51153a2c049a585b11e8855bba899463e8bea1714b6a81dfd0c12e8
+hash: sha256:a45c1e476868612347e4d4e933aa4766fa72d24d741e35ac6aa3c689049f8bff

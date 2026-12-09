@@ -8,10 +8,10 @@ body:
   hash: sha256:ba55e4a9f233dc835f953eaee119944c79530c3084896c13771cd4d3b789cc49
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第二本, id: KR6k0166_X_2a-juan-start, juan_n: 2a, jhead: 四分律鈔批卷第二本}
-  - {type: 其他, offset: 12, content: 重釋六隨文判釋, id: KR6k0166_X_2a-mulu-1, level: '2'}
-  - {type: 序, offset: 183, content: 第一釋序, id: KR6k0166_X_2a-mulu-2, level: '3'}
-  - {type: 其他, offset: 13108, content: 第二略列三十篇名, id: KR6k0166_X_2a-mulu-3, level: '3'}
-  - {type: 其他, offset: 14740, content: 第三正釋十門義, id: KR6k0166_X_2a-mulu-4, level: '3'}
+  - {type: 'cbeta:mulu', offset: 12, content: 重釋六隨文判釋, id: KR6k0166_X_2a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 183, content: 第一釋序, id: KR6k0166_X_2a-mulu-2, level: '3', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 13108, content: 第二略列三十篇名, id: KR6k0166_X_2a-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14740, content: 第三正釋十門義, id: KR6k0166_X_2a-mulu-4, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 21015, content: 四分律鈔批卷第二本, id: KR6k0166_X_2a-juan-end, juan_n: 2a, jhead: 四分律鈔批卷第二本}
 metadata:
   title: 四分律行事鈔批
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:22cfa668621bceb33b3993716fffc486834370d45c18d00fa5fb05388fbfd03d
+hash: sha256:c9b1d408e7ca86800c213ce5d7b96eb6f2669c5236fcaa2435a4ffa7386a4155

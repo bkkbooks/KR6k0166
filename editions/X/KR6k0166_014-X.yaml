@@ -8,7 +8,7 @@ body:
   hash: sha256:e54a57a3c5be0b93add55955ab93dfa82edb649865160d7a263a8e30e1574498
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第七本, id: KR6k0166_X_7a-juan-start, juan_n: 7a, jhead: 四分律鈔批卷第七本}
-  - {type: 其他, offset: 12, content: 隨戒釋相篇第十四, id: KR6k0166_X_7a-mulu-1, level: '4'}
+  - {type: 'cbeta:mulu', offset: 12, content: 隨戒釋相篇第十四, id: KR6k0166_X_7a-mulu-1, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 23778, content: 四分律鈔批卷第七本, id: KR6k0166_X_7a-juan-end, juan_n: 7a, jhead: 四分律鈔批卷第七本}
 metadata:
   title: 四分律行事鈔批
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:b28a5b89dc23282f581375b4d6b1aa0e2b16fca888fc6e3d1a14bd9c9c0abb1a
+hash: sha256:b42e2bb86d77ba806ba170a5dcb34e2d0f35d89e1da8cfa9b926f8cc78b2ba59

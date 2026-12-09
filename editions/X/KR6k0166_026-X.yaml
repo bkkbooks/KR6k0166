@@ -8,8 +8,8 @@ body:
   hash: sha256:a573fd4d9cb40ed73f2b828a4a570d70a39f2698a5e79d0d933c1f0c84ff4db0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第十三本, id: KR6k0166_X_13a-juan-start, juan_n: 13a, jhead: 四分律鈔批卷第十三本}
-  - {type: 其他, offset: 12, content: 四藥受淨法篇第十八, id: KR6k0166_X_13a-mulu-1, level: '4'}
-  - {type: 其他, offset: 16830, content: 鉢器制聽篇十九, id: KR6k0166_X_13a-mulu-2, level: '4'}
+  - {type: 'cbeta:mulu', offset: 12, content: 四藥受淨法篇第十八, id: KR6k0166_X_13a-mulu-1, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16830, content: 鉢器制聽篇十九, id: KR6k0166_X_13a-mulu-2, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 20989, content: 四分律鈔批卷第十三本, id: KR6k0166_X_13a-juan-end, juan_n: 13a, jhead: 四分律鈔批卷第十三本}
 metadata:
   title: 四分律行事鈔批
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:39a24527c8ba59bf752c6ddd37bead90bc87af53613ecd96c2d25e433a83e230
+hash: sha256:262bec99fedce0470053f4b54e4d469a88e267a3bd9a7651e60f65ec741be322

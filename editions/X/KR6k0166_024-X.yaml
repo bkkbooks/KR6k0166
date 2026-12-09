@@ -8,7 +8,7 @@ body:
   hash: sha256:8a3f0379450cb736964ce259167b2686f44220aed4c031b4f4e56ebb88e32313
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第十二本, id: KR6k0166_X_12a-juan-start, juan_n: 12a, jhead: 四分律鈔批卷第十二本}
-  - {type: 其他, offset: 13, content: 懺六聚法篇第十六, id: KR6k0166_X_12a-mulu-1, level: '4'}
+  - {type: 'cbeta:mulu', offset: 13, content: 懺六聚法篇第十六, id: KR6k0166_X_12a-mulu-1, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 20625, content: 四分律鈔批卷第十二本, id: KR6k0166_X_12a-juan-end, juan_n: 12a, jhead: 四分律鈔批卷第十二本}
 metadata:
   title: 四分律行事鈔批
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:5555ef45fb75d21ac8107283def3db6fa6096cb5f48f341b93c2f8a6f22a9d76
+hash: sha256:8af00752ab2a5e3cbe38ec910af2efedf0e92b2d527421b1ae82d40da5ea1ae3

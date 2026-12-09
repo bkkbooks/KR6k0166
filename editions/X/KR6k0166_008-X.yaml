@@ -8,8 +8,8 @@ body:
   hash: sha256:baa8182d035de8cf36fa91d13945fa0d2efcceb10ac3904878967e72f398f552
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 四分律鈔批卷第四本, id: KR6k0166_X_4a-juan-start, juan_n: 4a, jhead: 四分律鈔批卷第四本}
-  - {type: 其他, offset: 12, content: 通辨羯磨篇第五, id: KR6k0166_X_4a-mulu-1, level: '4'}
-  - {type: 其他, offset: 14877, content: 結界方法篇第六, id: KR6k0166_X_4a-mulu-2, level: '4'}
+  - {type: 'cbeta:mulu', offset: 12, content: 通辨羯磨篇第五, id: KR6k0166_X_4a-mulu-1, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14877, content: 結界方法篇第六, id: KR6k0166_X_4a-mulu-2, level: '4', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 23636, content: 四分律鈔批卷第四本, id: KR6k0166_X_4a-juan-end, juan_n: 4a, jhead: 四分律鈔批卷第四本}
 metadata:
   title: 四分律行事鈔批
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X42/X42n0736.xml
     old_id: X42n0736
-hash: sha256:ec2639b1b2510c9500e6c7f4c4bd22e5c6807c0cc441d920e0fa174dd02dfa70
+hash: sha256:8a12f4e6331f2887034fb10c1a65ea74c376e9b4b3347309ef997a4f4526e9a0
